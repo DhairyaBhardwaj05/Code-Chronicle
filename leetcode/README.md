@@ -22,4 +22,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3871-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/DhairyaBhardwaj05/Code-Chronicle/tree/master/LeetCode/3871-minimum-deletions-for-at-most-k-distinct-characters) |
+## Graph Theory
+|  |
+| ------- |
+| [1916-find-center-of-star-graph](https://github.com/DhairyaBhardwaj05/Code-Chronicle/tree/master/LeetCode/1916-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
