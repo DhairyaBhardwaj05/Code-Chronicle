@@ -5,10 +5,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1954-replace-all-digits-with-characters](https://github.com/DhairyaBhardwaj05/Code-Chronicle/tree/master/LeetCode/1954-replace-all-digits-with-characters) |
+| [2163-kth-distinct-string-in-an-array](https://github.com/DhairyaBhardwaj05/Code-Chronicle/tree/master/LeetCode/2163-kth-distinct-string-in-an-array) |
 | [3871-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/DhairyaBhardwaj05/Code-Chronicle/tree/master/LeetCode/3871-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Hash Table
 |  |
 | ------- |
+| [2163-kth-distinct-string-in-an-array](https://github.com/DhairyaBhardwaj05/Code-Chronicle/tree/master/LeetCode/2163-kth-distinct-string-in-an-array) |
 | [3871-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/DhairyaBhardwaj05/Code-Chronicle/tree/master/LeetCode/3871-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Greedy
 |  |
@@ -21,9 +23,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Counting
 |  |
 | ------- |
+| [2163-kth-distinct-string-in-an-array](https://github.com/DhairyaBhardwaj05/Code-Chronicle/tree/master/LeetCode/2163-kth-distinct-string-in-an-array) |
 | [3871-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/DhairyaBhardwaj05/Code-Chronicle/tree/master/LeetCode/3871-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Graph Theory
 |  |
 | ------- |
 | [1916-find-center-of-star-graph](https://github.com/DhairyaBhardwaj05/Code-Chronicle/tree/master/LeetCode/1916-find-center-of-star-graph) |
+## Array
+|  |
+| ------- |
+| [2163-kth-distinct-string-in-an-array](https://github.com/DhairyaBhardwaj05/Code-Chronicle/tree/master/LeetCode/2163-kth-distinct-string-in-an-array) |
 <!---LeetCode Topics End-->
